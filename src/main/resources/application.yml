@@ -1,0 +1,31 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/paymentsdb
+
+server:
+  port: 8080
+
+jwt:
+  secret: superStrongSecretKeyChangeInProduction1234567890
+  expiration-ms: 86400000  # 24 часа
+
+admin:
+  username: admin
+  password: admin123
+  email: admin@example.com
+
+
+default:
+  user:
+    username: user
+    password: user123
+    email: user@example.com
+
+app:
+  scheduler:
+    cron: "0 */5 * * * *"  # каждые 5 минут
+
+logging:
+  level:
+    org.springframework.security: DEBUG
